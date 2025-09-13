@@ -3,4 +3,16 @@ Para el logo de nuestro equipo, quisimos hacer una fusión entre las iniciales d
 
 <img width="1024" height="474" alt="ChatGPT Image 26 ago 2025, 13_53_11" src="https://github.com/user-attachments/assets/13f11e2f-cf4f-44a7-acde-48d0ecb4ad7a" />
 
+# Modelo verbal
+.
+.
+.
+
+# Diagrama de clases
+.
+.
+.
+
+# Diagrama de arquitectura
+
 
