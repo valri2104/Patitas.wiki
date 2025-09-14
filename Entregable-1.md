@@ -9,9 +9,9 @@ Para el logo de nuestro equipo, quisimos hacer una fusión entre las iniciales d
 .
 
 # 3. Diagrama de clases
-.
-.
-.
+<img width="869" height="1072" alt="Diagrama de Clases" src="https://github.com/user-attachments/assets/74be4c4c-2f19-4a7a-9522-a2089dd0327c" />
+
+
 
 # 4. Diagrama de arquitectura
 
