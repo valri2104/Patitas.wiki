@@ -13,7 +13,7 @@
 - Cada desarrollador tendrá **una sola rama personal** donde realizará todos sus desarrollos.  
 - El nombre de la rama debe seguir el formato:  
   `nombre-desarrollador`  
-  Ejemplo: `juan`, `camilo`, `valeria`.  
+  Ejemplo: `emma`, `camilo`, `valeria`.  
 - Todas las funcionalidades asignadas al desarrollador se implementarán en **su rama personal**.  
 
 #### Pull Requests (PR)
