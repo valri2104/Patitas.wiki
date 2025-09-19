@@ -18,7 +18,7 @@ composer require laravel/pint --dev
 ./vendor/bin/pint --preset=laravel
 ```
 
-## Configración personalizada (`print.json`)
+## Configración personalizada (`pint.json`)
 El proyecto incluye un archivo `pint.json` en la raíz, con reglas estrictas que garantizan la consistencia en el estilo del código:
 ```json
 {
