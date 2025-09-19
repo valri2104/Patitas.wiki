@@ -1,5 +1,5 @@
 # Descripción general
-...
+Patitas es un e-commerce donde las personas pueden comprar distintos productos para sus mascotas y, con un factor diferencial de que, se podrán agendar citas con veterinarios.
 
 ### Colaboradores
 * Valeria cardona Urrea
