@@ -34,7 +34,7 @@
 ## Buenas Prácticas en Controladores
 
 1. **Tipado de Funciones**  
-   - Todas las funciones del controlador deben tener definidos los **tipados de las variables de entrada y salida**.  
+   - Todas las funciones del controlador deben tener definidos los **tipados de los parámetros  el tipado de retorno**.  
    - Ejemplo:  
      ```php
      public function show(int $id): View
