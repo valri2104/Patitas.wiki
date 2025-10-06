@@ -1,14 +1,13 @@
 # Definición
 Para este proyecto aplicamos las reglas de estilo de manera automatizada utilizando [Laravle Pint](https://laravel.com/docs/12.x/pint).
 
-## Instalación
-
+## Uso
+Para formatear el código:
+1. Ingresa a la ruta del archivo que se desea formatear. Ejemplo:
 ```bash
-composer require laravel/pint --dev
+
 ```
 
-## Uso
-* Para formatear el código:
 ```bash
 ./vendor/bin/pint
 ```
