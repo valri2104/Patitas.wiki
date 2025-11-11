@@ -19,5 +19,5 @@ El beneficio de esta propuesta que deseamos implementar es que los clientes puda
 
 # 4. Diagrama de arquitectura
 
-<img width="1920" height="1080" alt="Diagrama de Arquitectura" src="https://github.com/user-attachments/assets/d4a56036-4c1e-4b36-b237-6feafa02e285" />
+<img width="4096" height="1458" alt="image" src="https://github.com/user-attachments/assets/c11c7de1-2eb8-4b95-9887-63c58965b2ca" />
 
